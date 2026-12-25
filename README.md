@@ -51,6 +51,9 @@ cd app && flutter analyze && flutter test
 - **JDK 25 / Gradle 8.12 note:** Android Studio `2026.2` bundles JDK `25.0.4.1`, which is incompatible with Gradle `8.12`; use `./scripts/build_android.sh` or set `JAVA_HOME` / `org.gradle.java.home` to JDK `21.0.11`.
 - **x86 target notice:** Flutter warns that Android `x86` target support will be removed in a future stable release.
 
+## Catatan Pengembangan
+100 persen dibuat pakai AI, tidak 100 persen sempurna, banyak revisinya ini.
+
 ## Handoff & License
 
 This initial repository contains the completed Android-first foundation (Phases 0 through 8) ready for downstream forks to extend UI/UX, run physical device testing, and optionally activate Phase 9 (iOS).  
