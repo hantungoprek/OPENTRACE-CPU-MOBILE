@@ -1,0 +1,1 @@
+/usr/bin/c++ -dynamiclib -Wl,-headerpad_max_install_names -o libopentrace_ffi.dylib -install_name @rpath/libopentrace_ffi.dylib CMakeFiles/opentrace_ffi.dir/src/ffi/opentrace_c_api.cpp.o  libopentrace_engine.a

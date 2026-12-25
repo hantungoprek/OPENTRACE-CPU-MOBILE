@@ -1,0 +1,83 @@
+Start testing: Dec 25 09:25 WIB
+----------------------------------------------------------
+1/5 Testing: foundation_tests
+1/5 Test: foundation_tests
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/opentrace_native_tests"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build
+"foundation_tests" start time: Dec 25 09:25 WIB
+Output:
+----------------------------------------------------------
+opentrace_native_tests: foundation checks passed (C++=202002)
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"foundation_tests" end time: Dec 25 09:25 WIB
+"foundation_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/5 Testing: engine_foundation_tests
+2/5 Test: engine_foundation_tests
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/opentrace_engine_foundation_tests"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build
+"engine_foundation_tests" start time: Dec 25 09:25 WIB
+Output:
+----------------------------------------------------------
+opentrace_engine_foundation_tests: all tests passed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"engine_foundation_tests" end time: Dec 25 09:25 WIB
+"engine_foundation_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/5 Testing: workload_tests
+3/5 Test: workload_tests
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/opentrace_workload_tests"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build
+"workload_tests" start time: Dec 25 09:25 WIB
+Output:
+----------------------------------------------------------
+opentrace_workload_tests: all tests passed
+<end of output>
+Test time =   0.66 sec
+----------------------------------------------------------
+Test Passed.
+"workload_tests" end time: Dec 25 09:25 WIB
+"workload_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/5 Testing: scheduler_tests
+4/5 Test: scheduler_tests
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/opentrace_scheduler_tests"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build
+"scheduler_tests" start time: Dec 25 09:25 WIB
+Output:
+----------------------------------------------------------
+opentrace_scheduler_tests: all tests passed
+<end of output>
+Test time =   9.31 sec
+----------------------------------------------------------
+Test Passed.
+"scheduler_tests" end time: Dec 25 09:25 WIB
+"scheduler_tests" time elapsed: 00:00:09
+----------------------------------------------------------
+
+5/5 Testing: c_api_tests
+5/5 Test: c_api_tests
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/opentrace_c_api_tests"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build
+"c_api_tests" start time: Dec 25 09:25 WIB
+Output:
+----------------------------------------------------------
+opentrace_c_api_tests: all tests passed
+<end of output>
+Test time =   0.28 sec
+----------------------------------------------------------
+Test Passed.
+"c_api_tests" end time: Dec 25 09:25 WIB
+"c_api_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 25 09:25 WIB

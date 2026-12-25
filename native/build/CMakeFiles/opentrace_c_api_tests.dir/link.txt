@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/opentrace_c_api_tests.dir/tests/test_c_api.cpp.o -o opentrace_c_api_tests  -Wl,-rpath,"/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build" libopentrace_ffi.dylib

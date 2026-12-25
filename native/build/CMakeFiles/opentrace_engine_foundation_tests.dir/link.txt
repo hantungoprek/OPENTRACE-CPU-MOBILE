@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/opentrace_engine_foundation_tests.dir/tests/test_engine_foundation.cpp.o -o opentrace_engine_foundation_tests  libopentrace_engine.a

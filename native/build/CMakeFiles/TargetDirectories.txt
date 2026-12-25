@@ -1,0 +1,10 @@
+/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/CMakeFiles/opentrace_engine.dir
+/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/CMakeFiles/opentrace_ffi.dir
+/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/CMakeFiles/opentrace_native_tests.dir
+/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/CMakeFiles/opentrace_engine_foundation_tests.dir
+/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/CMakeFiles/opentrace_workload_tests.dir
+/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/CMakeFiles/opentrace_scheduler_tests.dir
+/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/CMakeFiles/opentrace_c_api_tests.dir
+/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/CMakeFiles/test.dir
+/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/CMakeFiles/edit_cache.dir
+/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU MOBILE AI/native/build/CMakeFiles/rebuild_cache.dir
